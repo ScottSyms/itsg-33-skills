@@ -19,8 +19,9 @@ The Cyber Centre does not publish OSCAL, so the build scrapes the official HTML:
 Facts about the data:
 - `PT` (privacy) and `PM` (program management) are *not allocated* to the Medium baseline, so
   `--profile medium` returns nothing for them. Use `--profile all`.
-- Canadian-specific enhancements use 3-digit numbers, e.g. `SC-13(401)` Protected B data in
-  transit.
+- Canadian-specific enhancements use 3-digit numbers, e.g. `AC-17(400)` Privileged accounts
+  remote access. Some of them, such as the `SC-13(400–402)` Protected A/B/C items, are withdrawn
+  into their base control.
 - The Medium profile only gives suggested values for about 17 ODPs. Every other ODP shows as
   `unset`.
 - ODP numbering is derived from the CCCS text and may not match NIST's `ac-02_odp.NN` ids.
