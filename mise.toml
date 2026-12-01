@@ -1,0 +1,25 @@
+[tools]
+python = "3.12"
+
+[env]
+_.python.venv = { path = ".venv", create = true }
+
+[tasks.install]
+description = "Install Python dependencies into .venv"
+run = ["python -m ensurepip --upgrade", "python -m pip install -q --disable-pip-version-check -r requirements.txt -r requirements-dev.txt"]
+
+[tasks.fetch]
+description = "Fetch ITSP.10.033 / -01 HTML from cyber.gc.ca and NIST SP 800-53A OSCAL into data/raw"
+run = "python scripts/fetch_sources.py"
+
+[tasks.build]
+description = "Compile data/raw into data/itsp10033.duckdb"
+run = "python scripts/build_db.py"
+
+[tasks.test]
+description = "Run the test suite"
+run = "pytest -q"
+
+[tasks.cli]
+description = "Run the control query CLI (mise run cli -- search 'mfa')"
+run = "python scripts/control_cli.py"

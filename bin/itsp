@@ -1,0 +1,8 @@
+#!/bin/sh
+# Thin wrapper so skills can call the CLI from any repo: `itsp search "tls"`.
+# Resolves the suite directory through symlinks (e.g. ~/.local/bin/itsp -> suite/bin/itsp).
+SELF=$(readlink -f "$0" 2>/dev/null || echo "$0")
+DIR=${ITSP_SUITE_DIR:-$(cd "$(dirname "$SELF")/.." && pwd)}
+PY="$DIR/.venv/bin/python"
+[ -x "$PY" ] || { echo '{"error":"venv missing; run `mise install && mise run install` in '"$DIR"'"}'; exit 2; }
+exec "$PY" "$DIR/scripts/control_cli.py" "$@"

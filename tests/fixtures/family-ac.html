@@ -1,0 +1,196 @@
+<html><body><main><h1>Access control</h1><h2 class="text-info" id="3.1-AC-02">AC-02 Account management</h2>
+<h3>Control</h3>
+<ol class="lst-upr-alph"><li>Define and document the types of accounts allowed and specifically prohibited for use within the system</li>
+<li>Assign account managers and data custodians</li>
+<li>Require [Assignment: organization-defined prerequisites and criteria] for group and role membership</li>
+<li>Specify
+	<ol><li>authorized users of the system</li>
+<li>group and role membership</li>
+<li>access authorizations (i.e., privileges) and [Assignment: organization-defined attributes (as required)] for each account</li>
+</ol></li>
+<li>Require approvals by [Assignment: organization-defined personnel orroles] for requests to create accounts</li>
+<li>Create, enable, modify, disable, and remove accounts in accordance with [Assignment: organization-defined policy, procedures, prerequisites, and criteria]</li>
+<li>Monitor the use of accounts</li>
+<li>Notify account managers and [Assignment: organization-defined personnel or roles] within
+	<ol><li>[Assignment: organization-defined time period] when accounts are no longer required or are dormant</li>
+<li>[Assignment: organization-defined time period] when users are terminated or transferred</li>
+<li>[Assignment: organization-defined time period] when system usage or need-to-know changes for an individual</li>
+</ol></li>
+<li>Authorize access to the system based on
+	<ol><li>a valid access authorization</li>
+<li>intended system usage</li>
+<li>[Assignment: organization-defined attributes (as required)]</li>
+</ol></li>
+<li>Periodically review accounts for compliance with account management requirements [Assignment: organization-defined frequency]</li>
+<li>Establish and implement a process for changing shared or group account authenticators (if deployed) when individuals are removed from the group</li>
+<li>Align account management processes with personnel termination and transfer processes</li>
+</ol><h3>Discussion</h3>
+<p>Examples of system account types include individual, shared, group, system, guest, anonymous, emergency, developer, temporary, and service. Identification of authorized system users and the specification of access privileges reflect the requirements in other controls related to security and privacy. Users requiring administrative privileges on system accounts receive additional scrutiny by organizational personnel responsible for approving such accounts and privileged access, including system owner, mission, or business owner, senior official in the department’s security governance, data custodian, or appropriate privacy senior official or executive. Types of accounts that organizations may wish to prohibit due to increased risk include shared, group, emergency, anonymous, temporary, and guest accounts.</p>
+<p>Where access involves personal information, security and privacy officials collaborate with the data custodian to establish the specific conditions for group and role membership; identify authorized users, group and role membership, and access authorizations for each account; and create, adjust, or remove system accounts in accordance with organizational policies. Policies can include such information as account expiration dates or other factors that trigger the disabling of accounts.</p>
+<p>Organizations may choose to define access privileges or other attributes by account, type of account, or a combination of the 2. Examples of other attributes required for authorizing access include restrictions on time of day, day of week, and point of origin. In defining other system account attributes, organizations consider system-related requirements and mission/business requirements. Failure to consider these factors could affect system availability.</p>
+<p>Temporary and emergency accounts are intended for short-term use. Organizations establish temporary accounts as part of normal account activation procedures when there is a need for short-term accounts without the demand for immediacy in account activation. Organizations establish emergency accounts in response to crisis situations and with the need for rapid account activation. Therefore, emergency account activation may bypass normal account authorization processes. Emergency and temporary accounts are not to be confused with infrequently used accounts, including local logon accounts used for special tasks or when network resources are unavailable (may also be known as accounts of last resort). Such accounts remain available and are not subject to automatic disabling or removal dates.</p>
+<p>Conditions for disabling or deactivating accounts include when shared/group, emergency, or temporary accounts are no longer required and when individuals are transferred or terminated. Changing shared/group authenticators when members leave the group is intended to ensure that former group members do not retain access to the shared or group account. Some types of system accounts may require specialized training.</p>
+<h3>Related controls and activities</h3>
+<p>AC-03, AC-05, AC-06, AC-17, AC-18, AC-20, AC-24, AU-02, AU-12, CM-05, IA-02, IA-04, IA-05, IA-08, MA-03, MA-05, PE-02, PL-04, PS-02, PS-04, PS-05, PS-07, PT-02, PT-03, SC-07, SC-12, SC-13, SC-37.</p>
+<h3>Enhancements</h3>
+<ul class="lst-none lst-spcd"><li><strong>(01) Account management: Automated system account management</strong>
+<ul class="list-unstyled"><li>Support of system accounts using [Assignment: organization-defined automated mechanisms].</li>
+<li><strong>Discussion:</strong> Automated system account management includes using automated mechanisms to
+		<ul><li>create, enable, modify, disable, and remove accounts</li>
+<li>notify account managers when an account is created, enabled, modified, disabled, or removed, or when users are terminated or transferred</li>
+<li>monitor system account usage; and report atypical system account usage</li>
+</ul></li>
+<li>Automated mechanisms can include internal system functions and email, telephonic, and text messaging notifications.</li>
+<li><strong>Related controls and activities:</strong> None.</li>
+</ul></li>
+<li><strong>(02) Account management: Automated temporary and emergency accounts management</strong>
+<ul class="list-unstyled"><li>Automatically [Selection (1): remove; disable] temporary and emergency accounts after [Assignment: organization-defined time period for each type of account].</li>
+<li><strong>Discussion:</strong> Management of temporary and emergency accounts includes the removal or disabling of such accounts automatically after a predefined time period rather than at the convenience of the system administrator. Automatic removal or disabling of accounts provides a more consistent implementation.</li>
+<li><strong>Related controls and activities:</strong> None.</li>
+</ul></li>
+<li><strong>(03) Account management: Disable accounts</strong>
+<ul class="list-unstyled"><li>Disable accounts within [Assignment: organization-defined time period] when the accounts
+		<ol class="lst-lwr-alph"><li>have expired</li>
+<li>are no longer associated with a user or individual</li>
+<li>are in violation of organizational policy</li>
+<li>have been inactive for [Assignment: organization-defined time period]</li>
+</ol></li>
+<li><strong>Discussion:</strong> Disabling expired, inactive, or otherwise anomalous accounts supports the concepts of least privilege and least functionality which reduce the attack surface of the system.</li>
+<li><strong>Related controls and activities:</strong> None</li>
+</ul></li>
+<li><strong>(04) Account management: Automated audit actions</strong>
+<ul class="list-unstyled"><li>Automatically audit account creation, modification, enabling, disabling, and removal actions.</li>
+<li><strong>Discussion:</strong> Account management audit records are defined in accordance with AU-02 and reviewed, analyzed, and reported in accordance with AU-06.</li>
+<li><strong>Related controls and activities:</strong> AU-02, AU-06.</li>
+</ul></li>
+<li><strong>(05) Account management: Inactivity logout</strong>
+<ul class="list-unstyled"><li>Require that users log out when [Assignment: organization-defined time period of expected inactivity or description of when to log out].</li>
+<li><strong>Discussion:</strong> Inactivity logout is behaviour- or policy-based and requires users to take physical action to log out when they are expecting inactivity longer than the defined period. Automatic enforcement of inactivity logout is addressed by AC-11.</li>
+<li><strong>Related controls and activities:</strong> AC-11.</li>
+</ul></li>
+<li><strong>(06) Account management: Dynamic privilege management</strong>
+<ul class="list-unstyled"><li>Implement [Assignment: organization-defined dynamic privilege management capabilities].</li>
+<li><strong>Discussion:</strong> In contrast to access control approaches that employ static accounts and predefined user privileges, dynamic access control approaches rely on runtime access control decisions facilitated by dynamic privilege management, such as attribute-based access control (ABAC).<br/>
+		While user identities remain relatively constant over time, user privileges typically change more frequently based on ongoing mission or business requirements and the operational needs of organizations. An example of dynamic privilege management is the immediate revocation of privileges from users as opposed to requiring that users terminate and restart their sessions to reflect changes in privileges.<br/>
+		Dynamic privilege management can also include mechanisms that change user privileges based on dynamic rules as opposed to editing specific user profiles. Examples include automatic adjustments of user privileges if they are operating out of their normal work times, if their job function or assignment changes, or if systems are under duress or in emergency situations. Dynamic privilege management includes the effects of privilege changes, for example, when there are changes to encryption keys used for communications.</li>
+<li><strong>Related controls and activities:</strong> AC-16.</li>
+</ul></li>
+<li><strong>(07) Account management: Privileged user accounts</strong>
+<ul class="list-unstyled"><li>
+<ol class="lst-lwr-alph"><li>Establish and administer privileged user accounts in accordance with [Selection (1): a role-based access scheme; an attribute-based access scheme]</li>
+<li>Monitor privileged role or attribute assignments</li>
+<li>Monitor changes to roles or attributes</li>
+<li>Revoke access when privileged role or attribute assignments are no longer appropriate</li>
+</ol></li>
+<li><strong>Discussion:</strong> Privileged roles are organization-defined roles assigned to individuals that allow those individuals to perform certain security-relevant functions that ordinary users are not authorized to perform. Privileged roles include key management, account management, database administration, system and network administration, and web administration. A role-based access scheme organizes permitted system access and privileges into roles. In contrast, an attribute-based access scheme specifies allowed system access and privileges based on attributes.</li>
+<li><strong>Related controls and activities:</strong> None.</li>
+</ul></li>
+<li><strong>(08) Account management: Dynamic account management</strong>
+<ul class="list-unstyled"><li>Create, activate, manage, and deactivate [Assignment: organization-defined system accounts] dynamically.</li>
+<li><strong>Discussion:</strong> Approaches for dynamically creating, activating, managing, and deactivating system accounts rely on automatically provisioning the accounts at runtime for entities that were previously unknown. Organizations plan for the dynamic management, creation, activation, and deactivation of system accounts by establishing trust relationships, business rules, and mechanisms with appropriate authorities to validate related authorizations and privileges.</li>
+<li><strong>Related controls and activities:</strong> AC-16.</li>
+</ul></li>
+<li><strong>(09) Account management: Restrictions on use of shared and group accounts</strong>
+<ul class="list-unstyled"><li>Only permit the use of shared and group accounts that meet [Assignment: organization-defined conditions for establishing shared and group accounts].</li>
+<li><strong>Discussion:</strong> Before permitting the use of shared or group accounts, organizations consider the increased risk due to the lack of accountability with such accounts.</li>
+<li><strong>Related controls and activities:</strong> None.</li>
+</ul></li>
+<li><strong>(10) Account management: Shared and group account credential change </strong>
+<ul class="list-unstyled"><li>Withdrawn: Incorporated into AC-02.</li>
+</ul></li>
+<li><strong>(11) Account management: Usage conditions</strong>
+<ul class="list-unstyled"><li>Enforce [Assignment: organization-defined circumstances and/or usage conditions] for [Assignment: organization-defined system accounts].</li>
+<li><strong>Discussion:</strong> Specifying and enforcing usage conditions helps to enforce the principle of least privilege, increase user accountability, and enable effective account monitoring. Account monitoring includes alerts generated if the account is used in violation of organizational parameters. Organizations can describe specific conditions or circumstances under which system accounts can be used, such as by restricting usage to certain days of the week, time of day, or specific durations of time.</li>
+<li><strong>Related controls and activities:</strong> None.</li>
+</ul></li>
+<li><strong>(12) Account management: Account monitoring for atypical usage</strong>
+<ul class="list-unstyled"><li>
+<ol class="lst-lwr-alph"><li>Monitor system accounts for [Assignment: organization-defined atypical usage]</li>
+<li>Report atypical usage of system accounts to [Assignment: organization-defined personnel or roles]</li>
+</ol></li>
+<li><strong>Discussion:</strong> Atypical usage includes accessing systems at certain times of the day or from locations that are not consistent with the normal usage patterns of individuals. Monitoring for atypical usage may reveal rogue behaviour by individuals or an attack in progress. Account monitoring may inadvertently create privacy risks since data collected to identify atypical usage may reveal previously unknown information about the behaviour of individuals. Organizations assess and document privacy risks from monitoring accounts for atypical usage in their privacy impact assessment (PIA) and make determinations that are in alignment with their privacy program plan.</li>
+<li><strong>Related controls and activities:</strong> AU-06, AU-07, CA-07, IR-08, SI-04.</li>
+</ul></li>
+<li><strong>(13) Account management: Disable accounts for high-risk individuals</strong>
+<ul class="list-unstyled"><li>Disable accounts of individuals within [Assignment: organization-defined time period] of discovery of [Assignment: organization-defined significant risks].</li>
+<li><strong>Discussion:</strong> Users who pose a significant security and/or privacy risk include individuals for whom reliable evidence indicates either the intention to use authorized access to systems to cause harm or through whom adversaries will cause harm. Such harm includes adverse impacts to organizational operations, organizational assets, individuals, other organizations, or Canada. Close coordination among system administrators, legal staff, human resource managers, and authorizing officials is essential when disabling system accounts for high-risk individuals.</li>
+<li><strong>Related controls and activities:</strong> AU-06, SI-04.</li>
+</ul></li>
+</ul><p><strong>References:</strong></p>
+<ul><li><a href="https://www.tbs-sct.canada.ca/pol/doc-eng.aspx?id=32611&amp;section=procedure&amp;p=B"><abbr title="Treasury Board Secretariat">TBS</abbr> Directive on Security Management: Appendix B: Mandatory Procedures for Information Technology Security Control </a></li>
+<li><a data-rel="internal" href="/en/guidance/managing-and-controlling-administrative-privileges-itsap10094">Managing and controlling administrative privileges (ITSAP.10.094) </a></li>
+<li><a data-rel="internal" href="/en/guidance/how-protect-your-organization-insider-threats-itsap10003-0">How to protect your organization from insider threats (ITSAP.10.003)</a></li>
+</ul>** TOP OF PAGE ******<div class="pull-right small text-muted mrgn-bttm-0"><a href="#wb-tphp">Top of page</a> <span aria-hidden="true" class="text-primary glyphicon glyphicon-circle-arrow-up"></span></div>
+<div class="clearfix"> </div>
+** END TOP OF PAGE **
+<hr/><h2 class="text-info" id="3.1-AC-07">AC-07 Unsuccessful logon attempts</h2>
+<h3>Control</h3>
+<ol class="lst-upr-alph"><li>Enforce a limit of [Assignment: organization-defined number] consecutive invalid logon attempts by a user during a [Assignment: organization-defined time period]</li>
+<li>Automatically [Selection (1 or more): lock the account or node for an [Assignment: organization-defined time period]; lock the account or node until released by an administrator; delay next logon prompt per [Assignment: organization-defined delay algorithm]; notify system administrator; take other [Assignment: organization-defined action]] when the maximum number of unsuccessful attempts is exceeded</li>
+</ol><h3>Discussion</h3>
+<p>The need to limit unsuccessful logon attempts and take subsequent action when the maximum number of attempts is exceeded applies regardless of whether the logon occurs via a local or network connection. Due to the potential for denial of service, automatic lockouts initiated by systems are usually temporary and automatically release after a predetermined, organization-defined time period.</p>
+<p>If a delay algorithm is selected, organizations may employ different algorithms for different components of the system based on the capabilities of those components. Responses to unsuccessful logon attempts may be implemented at the operating system and the application levels.</p>
+<p>Organization-defined actions that may be taken when the number of allowed consecutive invalid logon attempts is exceeded include prompting the user to answer a secret question in addition to the username and password, invoking a lockdown mode with limited user capabilities (instead of full lockout), allowing users to only logon from specified Internet Protocol (IP) addresses, requiring a CAPTCHA to prevent automated attacks, or applying user profiles such as location, time of day, IP address, device, or Media Access Control (MAC) address.</p>
+<p>If automatic system lockout or execution of a delay algorithm is not implemented in support of the availability objective, organizations consider a combination of other actions to help prevent brute force attacks. In addition to the above, organizations can prompt users to respond to a secret question before the number of allowed unsuccessful logon attempts is exceeded. Automatically unlocking an account after a specified period of time is generally not permitted. However, exceptions may be required based on operational mission or need.</p>
+<h3>Related controls and activities</h3>
+<p>AC-02, AC-09, AU-02, AU-06, IA-05.</p>
+<h3>Enhancements</h3>
+<ul class="lst-none lst-spcd"><li><strong>(01) Unsuccessful logon attempts: Automatic account lock</strong>
+<ul class="list-unstyled"><li>Withdrawn: Incorporated into AC-07.</li>
+</ul></li>
+<li><strong>(02) Unsuccessful logon attempts: Purge or wipe mobile device</strong>
+<ul class="list-unstyled"><li>Purge or wipe information from [Assignment: organization-defined mobile devices] based on [Assignment: organization-defined purging or wiping requirements and techniques] after [Assignment: organization-defined number] consecutive, unsuccessful device logon attempts.</li>
+<li><strong>Discussion:</strong> A mobile device is a computing device that has a small form factor such that it can be carried by a single individual; is designed to operate without a physical connection; possesses local, non-removable or removable data storage; and includes a self-contained power source.<br/>
+		Purging or wiping the device applies only to mobile devices for which the organization-defined number of unsuccessful logons occurs. The logon is to the mobile device, not to any one account on the device. Successful logons to accounts on mobile devices reset the unsuccessful logon count to zero. Purging or wiping may be unnecessary if the information on the device is protected with sufficiently strong encryption mechanisms.</li>
+<li><strong>Related controls and activities:</strong> AC-19, MP-05, MP-06.</li>
+</ul></li>
+<li><strong>(03) Unsuccessful logon attempts: Biometric attempt limiting</strong>
+<ul class="list-unstyled"><li>Limit the number of unsuccessful biometric logon attempts to [Assignment: organization-defined number].</li>
+<li><strong>Discussion:</strong> Biometrics are probabilistic in nature. The ability to successfully authenticate can be impacted by many factors, including matching performance and presentation attack detection mechanisms. Organizations select the appropriate number of attempts for users based on organizationally defined factors.</li>
+<li><strong>Related controls and activities:</strong> IA-03.</li>
+</ul></li>
+<li><strong>(04) Unsuccessful logon attempts: Use of alternate authentication factor</strong>
+<ul class="list-unstyled"><li>
+<ol class="lst-lwr-alph"><li>Allow the use of [Assignment: organization-defined authentication factors] that are different from the primary authentication factors after the number of organization-defined consecutive invalid logon attempts have been exceeded</li>
+<li>Enforce a limit of [Assignment: organization-defined number] consecutive invalid logon attempts through use of the alternative factors by a user during a [Assignment: organization-defined time period]</li>
+</ol></li>
+<li><strong>Discussion:</strong> The use of alternate authentication factors supports the objective of availability and allows a user who has inadvertently been locked out to use additional authentication factors to bypass the lockout.</li>
+<li><strong>Related controls and activities:</strong> IA-03.</li>
+</ul></li>
+</ul><p><strong>References:</strong></p>
+<ul><li><a data-rel="internal" href="/en/guidance/user-authentication-guidance-information-technology-systems-itsp30031-v3">User authentication guidance for information technology systems (ITSP.30.031) </a></li>
+</ul>** TOP OF PAGE ******<div class="pull-right small text-muted mrgn-bttm-0"><a href="#wb-tphp">Top of page</a> <span aria-hidden="true" class="text-primary glyphicon glyphicon-circle-arrow-up"></span></div>
+<div class="clearfix"> </div>
+** END TOP OF PAGE **
+<hr/><h2 class="text-info" id="3.1-AC-12">AC-12 Session termination</h2>
+<p><strong>Activity/Control:</strong> Automatically terminate a user session after [Assignment: organization-defined conditions or trigger events requiring session disconnect].</p>
+<h3>Discussion</h3>
+<p>Session termination addresses the termination of user-initiated logical sessions (in contrast to SC-10, which addresses the termination of network connections associated with communications sessions (i.e., network disconnect)). A logical session (for local, network, and remote access) is initiated whenever a user (or process acting on behalf of a user) accesses an organizational system. Such user sessions can be terminated without terminating network sessions.</p>
+<p>Session termination ends all processes associated with a user’s logical session except for those processes that are specifically created by the user (i.e., session owner) to continue after the session is terminated. Conditions or trigger events that require automatic termination of the session include organization-defined periods of user inactivity, targeted responses to certain types of incidents, or time-of-day restrictions on system use.</p>
+<h3>Related controls and activities</h3>
+<p>MA-04, SC-10, SC-23.</p>
+<h3>Enhancements</h3>
+<ul class="lst-none lst-spcd"><li><strong>(01) Session termination: User-initiated logouts</strong>
+<ul class="list-unstyled"><li>Provide a logout capability for user-initiated communications sessions whenever authentication is used to gain access to [Assignment: organization-defined information resources].</li>
+<li><strong>Discussion:</strong> Information resources to which users gain access via authentication include local workstations, databases, and password-protected websites or web-based services.</li>
+<li><strong>Related controls and activities:</strong> None.</li>
+</ul></li>
+<li><strong>(02) Session termination: Termination message</strong>
+<ul class="list-unstyled"><li>Display an explicit logout message to users indicating the termination of authenticated communications sessions.</li>
+<li><strong>Discussion:</strong> Logout messages for web access can be displayed after authenticated sessions have been terminated. However, for certain types of sessions, including file transfer protocol (FTP) sessions, systems typically send logout messages as final messages prior to terminating sessions.</li>
+<li><strong>Related controls and activities:</strong> None.</li>
+</ul></li>
+<li><strong>(03) Session termination: Timeout warning message</strong>
+<ul class="list-unstyled"><li>Display an explicit message to users indicating that the session will end in [Assignment: organization-defined time until end of session].</li>
+<li><strong>Discussion:</strong> To increase usability, notify users of pending session termination and prompt users to continue the session. The pending session termination time period is based on the parameters defined in the AC-12 base control.</li>
+<li><strong>Related controls and activities:</strong> None.</li>
+</ul></li>
+</ul><h3>References</h3>
+<p>None.</p>
+<hr/><h2 class="text-info" id="3.1-AC-13">AC-13 Supervision and review – access control</h2>
+<p>Withdrawn: Incorporated into AC-02 and AU-06.</p>
+** TOP OF PAGE ******
+<div class="pull-right small text-muted mrgn-bttm-0"><a href="#wb-tphp">Top of page</a> <span aria-hidden="true" class="text-primary glyphicon glyphicon-circle-arrow-up"></span></div>
+<div class="clearfix"> </div>
+** END TOP OF PAGE **
+<hr/></main></body></html>

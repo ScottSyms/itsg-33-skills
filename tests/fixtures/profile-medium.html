@@ -1,0 +1,113 @@
+<html><body><table><caption class="center-text" id="tab4.1">Table 4.1: Access control</caption><tr class="active"><th scope="col">Family</th>
+<th scope="col">ID</th>
+<th scope="col">Name</th>
+<th scope="col">Description</th>
+<th scope="col">Control/<br/>
+			Activity</th>
+<th scope="col">Suggested for this profile</th>
+<th scope="col">Suggested placeholder values</th>
+<th scope="col">Profile-specific notes</th>
+</tr><tr><td>AC</td>
+<td>02</td>
+<td>Account management</td>
+<td>
+<ol class="lst-upr-alph"><li>Define and document the types of accounts allowed and specifically prohibited for use within the system</li>
+<li>Assign account managers and data custodians</li>
+<li>Require [Assignment: organization-defined prerequisites and criteria] for group and role membership</li>
+<li>Specify:
+				<ol><li>authorized users of the system</li>
+<li>group and role membership</li>
+<li>access authorizations (i.e., privileges) and [Assignment: organization-defined attributes (as required)] for each account</li>
+</ol></li>
+<li>Require approvals by [Assignment: organization-defined personnel or roles] for requests to create accounts</li>
+<li>Create, enable, modify, disable, and remove accounts in accordance with [Assignment: organization-defined policy, procedures, prerequisites, and criteria]</li>
+<li>Monitor the use of accounts</li>
+<li>Notify account managers and [Assignment: organization-defined personnel or roles] within:
+				<ol><li>[Assignment: organization-defined time period] when accounts are no longer required or are dormant</li>
+<li>[Assignment: organization-defined time period] when users are terminated or transferred</li>
+<li>[Assignment: organization-defined time period] when system usage or need-to-know changes for an individual</li>
+</ol></li>
+<li>Authorize access to the system based on:
+				<ol><li>a valid access authorization</li>
+<li>intended system usage</li>
+<li>[Assignment: organization-defined attributes (as required)]</li>
+</ol></li>
+<li>Periodically review accounts for compliance with account management requirements [Assignment: organization-defined frequency]</li>
+<li>Establish and implement a process for changing shared or group account authenticators (if deployed) when individuals are removed from the group</li>
+<li>Align account management processes with personnel termination and transfer processes</li>
+</ol></td>
+<td>Control</td>
+<td>Selected</td>
+<td>(J) frequency [at a frequency no longer than monthly]</td>
+<td>NA</td>
+</tr><tr><td>AC</td>
+<td>02(01)</td>
+<td>Account management</td>
+<td>Account management: Automated system account management<br/>
+			Support the management of system accounts using [Assignment: organization-defined automated mechanisms].</td>
+<td>Control</td>
+<td>Selected</td>
+<td>NA</td>
+<td>NA</td>
+</tr><tr><td>AC</td>
+<td>02(02)</td>
+<td>Account management</td>
+<td>Account management: Automated temporary and emergency account management<br/>
+			Automatically [Selection (one): remove; disable] temporary and emergency accounts after [Assignment: organization-defined time period for each type of account].</td>
+<td>Control</td>
+<td>Selected</td>
+<td>time period [not to exceed 48 hours after no longer being required]</td>
+<td>NA</td>
+</tr><tr><td>AC</td>
+<td>02(03)</td>
+<td>Account management</td>
+<td>Account management: Disable accounts<br/>
+			Disable accounts within [Assignment: organization-defined time period] when the accounts:
+			<ol class="lst-lwr-alph"><li>have expired</li>
+<li>are no longer associated with a user or individual</li>
+<li>are in violation of organizational policy</li>
+<li>have been inactive for [Assignment: organization-defined time period]</li>
+</ol></td>
+<td>Control</td>
+<td>Selected</td>
+<td>a. b. time period [not to exceed 30 days]<br/>
+			c. time period [not to exceed 24 hours]</td>
+<td>NA</td>
+</tr><tr><td>AC</td>
+<td>07</td>
+<td>Unsuccessful logon attempts</td>
+<td>
+<ol class="lst-upr-alph"><li>Enforce a limit of [Assignment: organization-defined number] consecutive invalid logon attempts by a user during a [Assignment: organization-defined time period].</li>
+<li>Automatically [Selection (one or more): lock the account or node for an [Assignment: organization-defined time period]; lock the account or node until released by an administrator; delay next logon prompt per [Assignment: organization-defined delay algorithm]; notify system administrator; take other [Assignment: organization-defined action]] when the maximum number of unsuccessful attempts is exceeded.</li>
+</ol></td>
+<td>Control</td>
+<td>Selected</td>
+<td>A. number [of a maximum of 5]<br/>
+			A. time period [period of at least 5 minutes]</td>
+<td>NA</td>
+</tr><tr><td>AC</td>
+<td>12</td>
+<td>Session termination</td>
+<td>Automatically terminate a user session after [Assignment: organization-defined conditions or trigger events requiring session disconnect].</td>
+<td>Control</td>
+<td>Selected</td>
+<td>NA</td>
+<td>NA</td>
+</tr><tr><td>AC</td>
+<td>12(01)</td>
+<td>Session termination</td>
+<td>Session termination: User-initiated logouts<br/>
+			Provide a logout capability for user-initiated communications sessions whenever authentication is used to gain access to [Assignment: organization-defined information resources].</td>
+<td>Control</td>
+<td>Not selected</td>
+<td>NA</td>
+<td>NA</td>
+</tr><tr><td>AC</td>
+<td>13</td>
+<td>Supervision and review — access control</td>
+<td>Withdrawn: Incorporated into AC-02 and AU-06.</td>
+<td>NA</td>
+<td>NA</td>
+<td>NA</td>
+<td>NA</td>
+</tr></table></body></html>

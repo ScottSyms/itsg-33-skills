@@ -1,0 +1,7 @@
+data/raw/*
+!data/raw/.gitkeep
+*.duckdb
+*.duckdb.wal
+.venv/
+__pycache__/
+.pytest_cache/

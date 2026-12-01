@@ -1,0 +1,38 @@
+# Starting point for a target repo's .security/inheritance.yaml.
+# Copy, then edit environment/providers/layers to match what the manifests show.
+# Families listed under inherited_families are skipped during control discovery.
+profile: ITSP.10.033-01-MEDIUM
+environment: Kubernetes / Protected B Cloud   # e.g. "AWS ECS / Protected B", "On-prem VMware"
+inherited_families:
+  - family: PE   # Physical and environmental protection
+    provider: Cloud Service Provider (CSP)
+    status: Fully Inherited
+  - family: PS   # Personnel security
+    provider: Departmental Security (GC)
+    status: Fully Inherited
+  - family: AT   # Awareness and training
+    provider: Departmental Security (GC)
+    status: Fully Inherited
+  - family: CP   # Contingency planning
+    provider: Platform / CSP backup and DR services
+    status: Fully Inherited     # set to "Partially Inherited" if the app owns its own backups
+  - family: MP   # Media protection
+    provider: Cloud Service Provider (CSP)
+    status: Fully Inherited
+  - family: PM   # Program management (organization-wide, not in Medium baseline)
+    provider: Departmental Security (GC)
+    status: Fully Inherited
+shared_families:
+  - family: AU
+    platform_layer: Cluster log shipping (e.g. FluentBit) / Cloud SIEM
+    app_layer: Structured JSON application stdout logs
+  - family: SC
+    platform_layer: Ingress TLS termination / service mesh mTLS / NetworkPolicies
+    app_layer: In-memory secret handling, parameterized DB queries, outbound TLS
+  - family: IA
+    platform_layer: Identity provider (e.g. Entra ID / GCKey / Keycloak)
+    app_layer: Token validation, session binding, service account credentials
+  - family: CM
+    platform_layer: Cluster baseline / admission policies
+    app_layer: Dockerfile, Helm values, IaC in this repo
+# Families not listed above are treated as System-Specific.
